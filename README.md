@@ -1,4 +1,4 @@
-# OOP-PythonAssignment-200L-NUN-2026
+# OOP-PythonAssignment-200L-NUN-2026 / App Initialization Steps
 This is the repository to submit your python project.
 
 Creating a pull request is a common workflow in collaborative software development, particularly when using version control systems like Git. The original repository is https://github.com/eyahi/OOP-PythonAssignment-200L-NUN-2026.git and you do not have write access to it, you will need to make a pull request for me to see your work. The steps to do pull request are given below
@@ -60,5 +60,42 @@ Be prepared for feedback and discussion. Make the necessary changes locally, com
 
 Repeat this process until your changes are approved and merged into the original repository.
 
+---
+
+### 🚀 Live Demo
+You can access the fully deployed live version of the app directly here:  
+👉 **[https://project-gold-ring.reflex.run/](https://project-gold-ring.reflex.run/)**
+
+
+# App Initialization Steps
+
+Follow these steps to set up and run the Reflex app from scratch in PowerShell.
+
+**1. Navigate into the Project directory**
+First, move into the `Project` directory where your app and virtual environment are located:
+```powershell
+cd Project
+```
+
+**2. Activate the Virtual Environment**
+Activate your existing Python virtual environment using the correct PowerShell syntax:
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+*(Note: If you get a "running scripts is disabled on this system" error, you can use the batch file instead by running: `venv\Scripts\activate.bat`)*
+
+**3. Install the dependencies (if you haven't already)**
+Make sure all required packages (including Reflex) are installed:
+```powershell
+pip install -r requirements.txt
+```
+
+**4. Run the Reflex app**
+Once the environment is active (you should see `(venv)` at the beginning of your prompt) and the dependencies are installed, you can start the development server:
+```powershell
+reflex run
+```
+
+This will compile your app and make it available at `http://localhost:3000`.
 
 
