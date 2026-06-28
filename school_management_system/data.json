@@ -1,0 +1,36 @@
+{
+    "students": {
+        "252030063": {
+            "student_id": "252030063",
+            "name": "Rufai",
+            "age": 17,
+            "courses": [],
+            "grades": {}
+        },
+        "teheh": {
+            "student_id": "teheh",
+            "name": "jenene",
+            "age": 15,
+            "courses": [],
+            "grades": {}
+        }
+    },
+    "courses": {
+        "get233": {
+            "course_code": "get233",
+            "course_name": "engineering materials"
+        },
+        "2033": {
+            "course_code": "2033",
+            "course_name": "get"
+        },
+        "sjsjs": {
+            "course_code": "sjsjs",
+            "course_name": "jk,lee"
+        },
+        "ywah": {
+            "course_code": "ywah",
+            "course_name": "name"
+        }
+    }
+}
